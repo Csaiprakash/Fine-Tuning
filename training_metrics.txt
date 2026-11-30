@@ -1,0 +1,30 @@
+
+BackendPrep AI - Training Results
+
+MODEL DETAILS
+Base Model: Qwen2.5-0.5B-Instruct
+Fine-tuning: QLoRA + LoRA + SFT
+Quantization: 4-bit
+GPU: NVIDIA Tesla T4
+GPU Memory: 14.56 GB
+
+DATASET
+Total Examples: 100
+Training Examples: 90
+Validation Examples: 10
+
+TRAINING CONFIGURATION
+Epochs: 2
+Batch Size: 2
+Gradient Accumulation Steps: 4
+Learning Rate: 0.0002
+Maximum Sequence Length: 1024
+
+TRAINING RESULTS
+Training Runtime: 40.2595 seconds
+Training Loss: 1.888996
+Samples Per Second: 4.471
+Steps Per Second: 0.596
+
+STATUS
+QLoRA fine-tuning completed successfully.
